@@ -1,31 +1,40 @@
-## Hi there 👋, I'm Mostafa  
+## Hi there 👋, I'm Mostafa Abbas  
 
-👨‍💻 Beginner Programmer  
-🐍 Learning Python  
-🌱 Always learning something new  
+🐍 Python Programmer  
+📱 Future Application Developer  
+💻 Passionate about learning and building software  
 
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently learning **Python programming**
-- 🌱 I’m focusing on **basics, problem solving, and simple projects**
-- 💡 Interested in **software development**
-- 🎯 My goal: become a professional programmer
+I am Mostafa Abbas, a Python programmer currently focused on learning and improving my programming skills.  
+I am building a strong foundation in Python and aiming to become a professional application developer in the future.  
+I enjoy problem-solving, writing clean code, and continuously learning new technologies.
 
 ---
 
 ### 🛠️ Languages & Tools
 - 🐍 Python  
-- 💻 VS Code  
+- 💻 Visual Studio Code  
+- 🖥️ Windows  
 - 🧠 Problem Solving  
 
 ---
 
-### 📚 What I'm Learning Now
-- Python Basics  
+### 📚 Currently Learning
+- Python Fundamentals  
 - Conditions & Loops  
 - Functions  
-- Simple Projects  
+- Simple Python Projects  
+- Application Development Concepts  
+
+---
+
+### 🎯 Future Goals
+- Become a professional application developer  
+- Build real-world applications  
+- Improve coding and problem-solving skills  
+- Learn advanced Python and related technologies  
 
 ---
 
@@ -35,4 +44,4 @@
 ---
 
 ### ⚡ Fun Fact
-I believe learning programming is a journey, not a race 🚀
+Consistency is the key to mastering programming 🚀

@@ -1,16 +1,38 @@
-## Hi there 👋
+## Hi there 👋, I'm Mostafa  
 
-<!--
-**Mostafashoo86-sudo/Mostafashoo86-sudo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👨‍💻 Beginner Programmer  
+🐍 Learning Python  
+🌱 Always learning something new  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 I’m currently learning **Python programming**
+- 🌱 I’m focusing on **basics, problem solving, and simple projects**
+- 💡 Interested in **software development**
+- 🎯 My goal: become a professional programmer
+
+---
+
+### 🛠️ Languages & Tools
+- 🐍 Python  
+- 💻 VS Code  
+- 🧠 Problem Solving  
+
+---
+
+### 📚 What I'm Learning Now
+- Python Basics  
+- Conditions & Loops  
+- Functions  
+- Simple Projects  
+
+---
+
+### 📫 How to Reach Me
+- GitHub: [Mostafashoo86-sudo](https://github.com/Mostafashoo86-sudo)
+
+---
+
+### ⚡ Fun Fact
+I believe learning programming is a journey, not a race 🚀
